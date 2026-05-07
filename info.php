@@ -1,7 +1,7 @@
 <?php
 
 
-$nome = "Juquinha";
+$nome = "Telésforo";
 echo $$nome;
 
 
